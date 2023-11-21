@@ -6,9 +6,6 @@ Welcome to the iching wiki!
 iching is a python package which implementing the algorithm of Iching.
 
 
-《读懂周易》其四：蓍草卜筮法实操演示
-
-
 蓍草卜筮法的基本原理及操作步骤：
 * 要获得一个爻，需要通过四营（分二、挂一、揲四、归奇）三易（将四营重复三次），以求得“6、7、8、9”四个数中的其中一个，进而得出阴阳爻。
 * 若要完成一个卦，则需要获得六个爻，亦即需要经过十八易才可成卦。
