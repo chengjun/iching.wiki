@@ -5,8 +5,7 @@ Welcome to the iching wiki!
 
 iching is a python package which implementing the algorithm of Iching.
 
-![image](https://github.com/chengjun/iching/assets/543384/b1fd6130-9c86-47ff-8d08-d547e7e688ef)
-
+![image](https://github.com/chengjun/iching/assets/543384/507c7368-a06f-4626-8101-794033540cf0)
 
 
 
