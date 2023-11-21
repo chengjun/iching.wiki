@@ -5,6 +5,10 @@ Welcome to the iching wiki!
 
 iching is a python package which implementing the algorithm of Iching.
 
+![image](https://github.com/chengjun/iching/assets/543384/b1fd6130-9c86-47ff-8d08-d547e7e688ef)
+
+
+
 
 蓍草卜筮法的基本原理及操作步骤：
 * 要获得一个爻，需要通过四营（分二、挂一、揲四、归奇）三易（将四营重复三次），以求得“6、7、8、9”四个数中的其中一个，进而得出阴阳爻。
