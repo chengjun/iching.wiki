@@ -10,6 +10,11 @@ iching is a python package which implementing the algorithm of Iching.
 
 
 蓍草卜筮法的基本原理及操作步骤：
+
+关于蓍草筮法《系辞传-上》第九章：
+
+“大衍（ yǎn）之数五十（有五），其用四十有九。分而为二以象两。挂一以象三。揲（ dié）之以四以象四时。归奇（jī）于扐（lè）以象闰。五岁再闰，故再扐而后挂。”
+
 * 要获得一个爻，需要通过四营（分二、挂一、揲四、归奇）三易（将四营重复三次），以求得“6、7、8、9”四个数中的其中一个，进而得出阴阳爻。
 * 若要完成一个卦，则需要获得六个爻，亦即需要经过十八易才可成卦。
 
@@ -33,6 +38,10 @@ iching is a python package which implementing the algorithm of Iching.
 挂一就是从右边一堆里拿出一根，夹在小指和无名指之间，这挂的1根是“人”，这样“天、地、人“三才就齐全了。
 
 挂一之后，左边没动还是22根，右边挂了1根，还剩26根。
+
+
+![image](https://github.com/chengjun/iching/assets/543384/95e05718-74e8-44c6-b439-68c3cb24a8ed)
+
 
 第三步：揲四
 
