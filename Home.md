@@ -16,7 +16,7 @@ iching is a python package which implementing the algorithm of Iching.
 然后从中拿出6根，放在卦筒或笔筒里，没有筒也可以在桌子的一个角落，因为这6根是用不到的，具体应用中只会用到49根，此谓“其用四十有九”。
 
 
-## 示例一（求第一个爻）
+## 求第一个爻
 
 
 ### 第一易
